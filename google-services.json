@@ -1,0 +1,35 @@
+{
+  "project_info": {
+    "project_number": "204294889417",
+    "project_id": "appointment-app-native",
+    "storage_bucket": "appointment-app-native.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:204294889417:android:2ece078a34616c3e905218",
+        "android_client_info": {
+          "package_name": "com.ai.appointment_native"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBR_ukjtaxmr2tvpNKQveWAx_7id0Bdhus"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1",
+  "buildscript": {
+    "dependencies": {
+      "classpath": "com.google.gms:google-services:4.4.3"
+    }
+  },
+  "apply": false
+}
